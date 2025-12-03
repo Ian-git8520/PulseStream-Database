@@ -18,7 +18,7 @@
 Run:
    python seed.py
 
-This will create `phase3.db` and insert seed data.
+This will create `Pulsestream.db` and insert seed data.
 
 ## Run CLI
    python cli.py
