@@ -83,7 +83,7 @@ def seed():
                 session.add(att)
         session.commit()
 
-        # comments (anonymous per schema)
+        # comments
         for c in SEED_COMMENTS:
             comment = Comment(title=c["title"], incident_id=incidents[c["incident_index"]].id)
             session.add(comment)
